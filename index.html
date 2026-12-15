@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet" />
+<title>tower×ニトリ フィット比較</title>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MKQ4P9QS');</script>
+<!-- End Google Tag Manager -->
+<style>
+:root{
+--page:#eaeaea;
+--bg:#ffffff; --col:#ffffff; --card:#ffffff;
+--ink:#111111; --ink2:#444444; --ink3:#5c5c5c;
+--line:#111111; --line2:#e3e3e0; --panel:#f4f4f2; --panel2:#e9e9e6;
+--photo:#f0f0ee;
+--btn-shadow:#dcdcdc;
+--accent:#009e96; --wm:#f0f0f0;
+--marker:#ffdc00;
+--boxfill:#eef0f2;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--page:#0d0d0d;
+--bg:#171717; --col:#171717; --card:#262626;
+--ink:#f4f4f4; --ink2:#c6c6c6; --ink3:#a8a8a8;
+--line:#f4f4f4; --line2:#333333; --panel:#202020; --panel2:#2c2c2c;
+--photo:#22252a;
+--btn-shadow:#3d3d3d;
+--accent:#2bc4ba; --wm:#202020;
+--boxfill:#1d2025;
+}
+}
+*{ box-sizing:border-box; }
+html, body{ overflow-x:hidden; overflow-x:clip; }
+img, svg{ max-width:100%; }
+button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]) { min-height:2rem; }
+body{
+margin:0; background:var(--page); color:var(--ink);
+font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+font-weight:500; line-height:1.8; -webkit-text-size-adjust:100%;
+padding:26px 14px 44px;
+}
+main{ max-width:1000px; margin:0 auto; background:var(--col); border-radius:28px; box-shadow:0 2px 28px rgba(0,0,0,.07); overflow:hidden; }
+section, .hero, footer{ padding:64px 44px; }
+section.band{ background:var(--panel); }
+footer{ padding-bottom:52px; }
+
+/* ---- hero ---- */
+.hero{ text-align:center; padding-top:72px; padding-bottom:56px; }
+.hero-label{ font-size:.85rem; font-weight:900; letter-spacing:.22em; text-transform:uppercase; margin:0 0 26px; display:flex; align-items:center; justify-content:center; gap:9px; }
+.hero-tag{ display:inline-block; border:1.5px solid var(--ink); border-radius:999px; padding:5px 20px; font-size:.8rem; font-weight:700; letter-spacing:.1em; margin:0 0 30px; }
+.dot{ flex:0 0 auto; width:9px; height:9px; border-radius:50%; background:var(--accent); }
+h1{ margin:0; }
+h1 .en{ display:block; font-size:clamp(3.2rem,11vw,5.8rem); font-weight:900; line-height:1.05; letter-spacing:-.01em; }
+h1 .ja{ display:block; position:relative; width:fit-content; max-width:100%; font-size:clamp(1.45rem,4.2vw,1.95rem); font-weight:900; letter-spacing:.08em; margin:22px auto 0; padding-bottom:10px; }
+h1 .ja::after{ content:""; position:absolute; left:4px; right:4px; bottom:0; height:7px; background:var(--marker); border-radius:999px; }
+.lead{ color:var(--ink2); font-size:.95rem; margin:26px auto 0; max-width:620px; text-align:left; }
+.lead strong{ color:var(--ink); }
+.hero-note{ font-size:.8rem; color:var(--ink3); margin:14px auto 0; max-width:620px; text-align:left; }
+
+/* ---- section heads ---- */
+.sec-head{ position:relative; margin:0 0 34px; }
+.sec-head .wm{ position:absolute; top:-40px; left:50%; transform:translateX(-50%); font-size:clamp(4.2rem,15vw,8.5rem); font-weight:900; letter-spacing:.02em; line-height:1; color:var(--wm); white-space:nowrap; pointer-events:none; }
+section.band .sec-head .wm{ color:var(--panel2); }
+.point-no{ position:relative; display:flex; align-items:center; justify-content:center; gap:16px; font-size:1.05rem; font-weight:900; letter-spacing:.2em; margin:0 auto 18px; max-width:560px; }
+.point-no::before, .point-no::after{ content:""; flex:1; height:1.5px; background:var(--ink); }
+h2{ position:relative; width:fit-content; max-width:100%; font-size:clamp(2rem,6vw,2.75rem); font-weight:900; letter-spacing:.05em; margin:0 auto; padding-bottom:12px; line-height:1.35; text-align:center; }
+h2::after{ content:""; position:absolute; left:4px; right:4px; bottom:0; height:8px; background:var(--marker); border-radius:999px; }
+.sec-sub{ text-align:left; color:var(--ink2); font-size:.9rem; margin:14px auto 0; max-width:640px; }
+
+/* ---- product selector ---- */
+.prod-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+.prod-btn{
+appearance:none; font:inherit; text-align:left; cursor:pointer;
+background:var(--bg); color:var(--ink); border:1.5px solid var(--line2); border-radius:16px;
+padding:12px 12px 10px; min-height:44px;
+transition:border-color .15s ease, background-color .15s ease;
+}
+.prod-btn:hover{ border-color:var(--ink3); }
+.prod-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.prod-btn[aria-pressed="true"]{ border:1.5px solid var(--ink); background:var(--panel); box-shadow:inset 0 0 0 1px var(--ink); }
+.prod-btn .thumb{ background:var(--photo); border-radius:10px; height:86px; display:flex; align-items:center; justify-content:center; overflow:hidden; margin-bottom:8px; }
+.prod-btn .thumb img{ max-width:92%; max-height:80px; object-fit:contain; mix-blend-mode:multiply; }
+.prod-btn .pname{ display:block; font-size:.86rem; font-weight:700; line-height:1.45; }
+.prod-btn .psize{ display:block; font-size:.74rem; color:var(--ink3); margin-top:2px; letter-spacing:.03em; }
+@media (prefers-color-scheme: dark){
+.prod-btn .thumb img{ mix-blend-mode:screen; filter:invert(1); }
+}
+
+/* ---- nitori cards ---- */
+.group-head{ display:flex; align-items:center; gap:10px; font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif; font-size:1.35rem; font-weight:700; letter-spacing:.04em; line-height:1.4; margin:30px 0 16px; }
+.group-head .dot{ width:16px; height:16px; }
+.group-head:first-of-type{ margin-top:0; }
+.carousel-wrap{ position:relative; max-width:100%; min-width:0; }
+#fitGroups{ min-width:0; max-width:100%; }
+.slide-btn{
+appearance:none; font:inherit; cursor:pointer; position:absolute; top:50%; transform:translateY(-50%); z-index:6;
+width:60px; height:60px; min-height:60px; padding:0; border-radius:50%; border:none;
+background:#e60012; color:#ffffff;
+display:flex; align-items:center; justify-content:center; font-size:2.1rem; font-weight:700; line-height:1;
+box-shadow:0 4px 16px rgba(0,0,0,.30);
+transition:opacity .15s ease, background-color .15s ease;
+}
+.carousel-wrap > .slide-prev{ left:-22px; }
+.carousel-wrap > .slide-next{ right:-22px; }
+.slide-btn span{ display:block; transform:translateY(-2px); }
+.carousel-wrap > .slide-prev span{ margin-right:-3px; }
+.carousel-wrap > .slide-next span{ margin-left:-3px; }
+.slide-dots{ display:flex; justify-content:center; align-items:center; gap:10px; padding:4px 0 2px; }
+.slide-dots button{
+appearance:none; width:12px; height:12px; min-height:12px; padding:0; border-radius:50%; border:none;
+background:var(--ink3); opacity:.4; cursor:pointer;
+}
+.slide-dots button[aria-current="true"]{ background:#e60012; opacity:1; }
+.slide-dots button:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.slide-btn:hover{ opacity:.82; }
+.slide-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.slide-btn:disabled{ opacity:.28; cursor:default; }
+.slide-btn:disabled:hover{ opacity:.28; }
+.item-grid{ display:grid; padding:4px 2px 14px; }
+.item-grid > .item-card{ grid-area:1 / 1; opacity:0; visibility:hidden; transform:translateY(10px); pointer-events:none; transition:opacity .28s ease, transform .28s ease, visibility 0s linear .28s; }
+.item-grid > .item-card.is-active{ opacity:1; visibility:visible; transform:none; pointer-events:auto; transition:opacity .28s ease, transform .28s ease; }
+.item-card{ background:var(--card); border:1px solid var(--line2); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
+section.band .item-card{ background:var(--bg); }
+.item-thumb{ background:var(--photo); height:250px; display:flex; align-items:center; justify-content:center; padding:16px; color:var(--ink); }
+.item-thumb img{ max-width:88%; max-height:218px; width:auto; height:auto; object-fit:contain; mix-blend-mode:multiply; }
+@media (prefers-color-scheme: dark){
+.item-thumb img{ mix-blend-mode:screen; filter:invert(1); }
+}
+.item-body{ padding:16px 58px 18px; display:flex; flex-direction:column; flex:1; }
+.item-body h3{ font-size:1.15rem; font-weight:800; line-height:1.5; margin:0 0 4px; }
+.item-size{ font-size:.82rem; color:var(--ink3); letter-spacing:.04em; margin:0 0 8px; }
+.item-fit{ font-size:.88rem; color:var(--ink2); margin:0 0 16px; flex:1; }
+.empty-note{ background:var(--card); border:1px solid var(--line2); border-radius:18px; padding:22px 24px; font-size:.92rem; color:var(--ink2); }
+section.band .empty-note{ background:var(--bg); }
+.empty-note strong{ color:var(--ink); }
+
+/* ---- custom picker ---- */
+.custom-block{ margin-top:44px; }
+.picker{ display:flex; flex-wrap:wrap; gap:12px; align-items:stretch; margin:4px 0 0; }
+.picker select{
+flex:1 1 260px; min-width:0; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:12px;
+padding:10px 12px; min-height:48px; max-width:100%;
+}
+.picker select:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.picker-note{ font-size:.8rem; color:var(--ink3); margin:10px 0 0; text-align:left; }
+.custom-empty{ font-size:.88rem; color:var(--ink3); margin:14px 0 0; }
+.item-card.custom{ position:relative; }
+.remove-btn{
+appearance:none; position:absolute; top:8px; right:8px; z-index:3;
+width:34px; height:34px; min-height:34px; border-radius:50%;
+background:var(--card); color:var(--ink); border:1.5px solid var(--ink);
+font:inherit; font-size:1rem; font-weight:900; line-height:1; cursor:pointer;
+display:flex; align-items:center; justify-content:center;
+}
+section.band .remove-btn{ background:var(--bg); }
+.remove-btn:hover{ background:var(--panel); }
+.remove-btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.verdict{
+display:inline-block; font-size:.82rem; font-weight:900; letter-spacing:.06em;
+border:1.5px solid var(--ink); border-radius:999px; padding:3px 14px; margin:0 0 8px;
+}
+.verdict.ok, .verdict.hook{ background:var(--accent); border-color:var(--accent); color:#ffffff; }
+.verdict.no{ color:var(--ink3); border-color:var(--ink3); }
+.vs{ font-size:.76rem; color:var(--ink3); margin:0 0 10px; line-height:1.65; }
+
+/* ---- code search ---- */
+.code-block{ margin-top:44px; }
+.picker input[type="text"]{
+flex:1 1 240px; min-width:0; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:12px;
+padding:10px 12px; min-height:48px; max-width:100%;
+}
+.picker input[type="text"]:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.code-result{ margin-top:16px; }
+.code-msg{ font-size:.92rem; font-weight:700; margin:0; text-align:left; }
+.ext-btns{ display:flex; flex-wrap:wrap; gap:12px; margin:14px 0 20px; }
+.manual-form{ background:var(--card); border:1px solid var(--line2); border-radius:16px; padding:18px; text-align:left; }
+section.band .manual-form{ background:var(--bg); }
+.manual-head{ font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif; font-size:1.15rem; font-weight:700; letter-spacing:.04em; line-height:1.4; margin:0 0 12px; }
+.manual-row{ display:flex; flex-wrap:wrap; gap:12px 18px; margin-bottom:14px; align-items:flex-end; }
+.manual-row label{ font-size:.84rem; font-weight:700; color:var(--ink2); display:flex; align-items:center; gap:6px; }
+.manual-row input[type="number"]{
+width:5.4em; font:inherit; font-size:.92rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:10px; padding:8px 10px; min-height:44px;
+}
+.manual-row select{
+font:inherit; font-size:.9rem; font-weight:700; color:var(--ink);
+background:var(--bg); border:1.5px solid var(--ink); border-radius:10px; padding:8px 10px; min-height:44px; max-width:100%;
+}
+.manual-row input[type="number"]:focus-visible, .manual-row select:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.code-note{ font-size:.82rem; color:var(--ink3); margin:0 0 10px; }
+
+/* ---- BUTTON 05 ---- */
+.btn{
+position:relative; display:inline-flex; align-items:center; min-height:48px; padding:10px 20px 10px 26px; border-radius:0;
+font-size:.88rem; font-weight:700; letter-spacing:.08em; text-decoration:none; cursor:pointer;
+background:var(--bg); color:var(--ink); border:1.5px solid transparent;
+transition:background-color .15s ease, color .15s ease;
+}
+.btn::before{
+content:""; position:absolute; inset:2px; box-sizing:border-box;
+background:var(--btn-shadow); z-index:0; pointer-events:none;
+}
+.btn::after{
+content:""; position:absolute; inset:-1.5px; box-sizing:border-box;
+border:1.5px solid var(--ink); z-index:2; pointer-events:none;
+}
+.btn-tx{ position:relative; z-index:1; display:inline-flex; align-items:center; gap:16px; }
+.btn-tx::after{ content:"→"; font-weight:700; line-height:1; transition:transform .15s ease; }
+.btn:hover .btn-tx::after, .btn:active .btn-tx::after{ transform:translateX(4px); }
+.btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
+.item-body .btn{ align-self:flex-start; }
+.buy-btns{ display:flex; flex-direction:column; gap:10px; align-items:flex-start; }
+
+/* ---- footer notes ---- */
+footer .notes{ font-size:.84rem; color:var(--ink2); }
+footer .notes h2{ text-align:left; font-size:1.4rem; margin-left:0; margin-right:0; margin-bottom:12px; padding-bottom:8px; }
+footer .notes h2::after{ left:2px; right:2px; height:6px; }
+footer .notes ul{ margin:0; padding-left:1.2em; }
+footer .notes li{ margin-bottom:8px; }
+footer .credit{ font-size:.78rem; color:var(--ink3); margin-top:26px; }
+
+@media (max-width:760px){
+.item-body{ padding-left:52px; padding-right:52px; }
+.slide-btn{ width:50px; height:50px; min-height:50px; font-size:1.8rem; }
+.carousel-wrap > .slide-prev{ left:-14px; }
+.carousel-wrap > .slide-next{ right:-14px; }
+body{ padding:14px 8px 30px; }
+main{ border-radius:22px; }
+section, .hero, footer{ padding:44px 20px; }
+.hero{ padding-top:52px; }
+.prod-grid{ grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); }
+}
+@media (prefers-reduced-motion: reduce){
+*{ transition:none !important; }
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MKQ4P9QS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <div class="hero">
+    <p class="hero-label"><span class="dot"></span>TOWER × NITORI FIT CHECK<span class="dot"></span></p>
+    <p class="hero-tag">山崎実業 tower × ニトリ</p>
+    <h1>
+      <span class="en">tower × NITORI</span>
+      <span class="ja">ニトリアイテム、入る？入らない？</span>
+    </h1>
+    <p class="lead">towerのマグネット収納11製品に、<strong>ニトリの定番アイテム</strong>が本当に収まるのかを、実寸で比べるページです。<br />製品を選ぶと、ぴったり収まるニトリアイテムが並びます。</p>
+    <p class="hero-note">ニトリアイテムの実寸は公式スペックで確認済み。<br />収まりは下記の注意書きもあわせてご覧ください。</p>
+  </div>
+
+  <section>
+    <div class="sec-head">
+      <span class="wm" aria-hidden="true">SELECT</span>
+      <p class="point-no">POINT 01</p>
+      <h2>tower製品を選ぶ</h2>
+    </div>
+    <div class="prod-grid" id="prodGrid" role="group" aria-label="tower製品一覧"></div>
+  </section>
+
+  <section class="band">
+    <div class="sec-head">
+      <span class="wm" aria-hidden="true">FIT</span>
+      <p class="point-no">POINT 02</p>
+      <h2 id="fitTitle">収まるニトリアイテム</h2>
+      <p class="sec-sub" id="fitSub"></p>
+    </div>
+
+    <div id="fitGroups"></div>
+
+    <div class="custom-block">
+      <p class="group-head"><span class="dot"></span>自分で選んで追加</p>
+      <div class="picker">
+        <select id="customSelect" aria-label="追加するニトリアイテムを選ぶ"></select>
+        <button type="button" class="btn" id="customAdd"><span class="btn-tx">追加する</span></button>
+      </div>
+      <p class="picker-note">おすすめ一覧にないアイテムも、ニトリアイテム全42点から選んで、いま選んでいるtower製品に収まるかその場で判定できます。tower製品を切り替えると、追加したアイテムの判定も自動で計算し直します。判定はスペースの目安寸法にもとづく自動判定です。実際の収まりは実測でご確認ください。</p>
+      <p class="custom-empty" id="customEmpty">まだ追加したアイテムはありません。上のプルダウンから選んでください。</p>
+      <div class="carousel-wrap" id="customCarousel" hidden>
+        <button type="button" class="slide-btn slide-prev" id="customPrev" aria-label="前のアイテムへ"><span aria-hidden="true">‹</span></button>
+        <div class="item-grid" id="customGrid"></div>
+        <button type="button" class="slide-btn slide-next" id="customNext" aria-label="次のアイテムへ"><span aria-hidden="true">›</span></button>
+        <div class="slide-dots" id="customDots"></div>
+      </div>
+    </div>
+
+    <div class="code-block">
+      <p class="group-head"><span class="dot"></span>商品コードで探す</p>
+      <div class="picker">
+        <input type="text" id="codeInput" inputmode="numeric" autocomplete="off" placeholder="7桁の商品コード（例：8912348）" aria-label="商品コード（7桁）" />
+        <button type="button" class="btn" id="codeBtn"><span class="btn-tx">コードで探す</span></button>
+      </div>
+      <p class="picker-note">ニトリの商品コード（7桁）を入れると、対応表に登録済みの商品ならその場で判定つきのカードが追加されます。未登録のコードは推測で補わず、外部検索と実寸の手入力で比べられます。</p>
+      <div id="codeResult" class="code-result" hidden>
+        <p class="code-msg" id="codeMsg"></p>
+        <div id="codeMissing" hidden>
+          <div class="ext-btns">
+            <a class="btn" id="rakutenBtn" href="#" target="_blank" rel="noopener"><span class="btn-tx">楽天市場でコード検索</span></a>
+            <a class="btn" id="nitoriCodeBtn" href="#" target="_blank" rel="noopener"><span class="btn-tx">ニトリ公式でコード検索</span></a>
+          </div>
+          <form id="manualForm" class="manual-form">
+            <p class="manual-head">実寸を入力して判定する</p>
+            <div class="manual-row">
+              <label>形
+                <select id="manShape" aria-label="形を選ぶ">
+                  <option value="box">幅・奥行・高さ</option>
+                  <option value="cyl">直径・高さ</option>
+                </select>
+              </label>
+            </div>
+            <div class="manual-row" id="manBoxRow">
+              <label>幅 <input type="number" id="manW" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>奥行 <input type="number" id="manD" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>高さ <input type="number" id="manH" min="0" step="0.1" inputmode="decimal" /> cm</label>
+            </div>
+            <div class="manual-row" id="manCylRow" hidden>
+              <label>直径 <input type="number" id="manDia" min="0" step="0.1" inputmode="decimal" /> cm</label>
+              <label>高さ <input type="number" id="manHC" min="0" step="0.1" inputmode="decimal" /> cm</label>
+            </div>
+            <p class="code-note" id="manErr"></p>
+            <button type="submit" class="btn"><span class="btn-tx">この実寸で判定する</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <div class="notes">
+      <h2>サイズと判定について</h2>
+      <ul>
+        <li>ニトリアイテムの実寸は、ニトリネット公式の仕様・サイズ欄（楽天市場のニトリ公式ショップを含む）で確認した値です。販売終了・仕様変更で変わる場合があります。</li>
+        <li>tower側の内寸は、ダストボックス＆収納ケース（内寸15×7×17.5cm）以外は公式に公表されていないため、外寸から壁厚を差し引いた<strong>目安</strong>で判定しています。収まりは目安としてご覧ください。際どいものは各カードに「実測推奨」と記しています。</li>
+        <li>トレイ型のラック（バスルーム系）は、ボトルの高さがフチを超えても立てて置けるため、底面に載るかどうかで判定しています。</li>
+        <li>マグネットスパイスボトルホルダー（小）については、ニトリの現行ラインナップに収まる細さのボトルがなかったため、「該当なし」と正直に表示しています。</li>
+        <li>各カードのボタンは商品ページへの直リンクです。Amazonに商品ページがあるものは「Amazonで見る」、それ以外はニトリ公式の商品ページ（「ニトリ公式で見る」／公式検索「ニトリ公式で探す」）へつないでいます。「Amazonで見る」はAmazonアソシエイトのリンクです（当サイトはAmazonアソシエイト・プログラムの参加者です）。価格・在庫はリンク先でご確認ください。</li>
+        <li>線画は実物の形状をもとに描いたイラストです。色や質感は実物と異なります。</li>
+        <li>「商品コードで探す」は、対応表に登録されたコードのみ自動で判定します。未登録のコードは推測で補わず、外部検索と実寸の手入力で比べる形にしています。</li>
+      </ul>
+      <p class="credit">towerは山崎実業株式会社の、ニトリは株式会社ニトリの製品・商標です。本ページは各社の公式ページではありません。</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+var TAG = "tarozirobr-22";
+/* 購入リンクは「検索結果」ではなく商品ページへ直リンクする。
+   Amazonの商品ページが実在するものは asin（実地確認済み）で dp リンク、
+   それ以外はニトリ公式の商品ページ（商品コード）／公式検索へつなぐ。 */
+function dpUrl(asin){
+  return "https://www.amazon.co.jp/dp/" + asin + "?tag=" + TAG;
+}
+function nitoriUrl(code){
+  return "https://www.nitori-net.jp/ec/product/" + code + "s/";
+}
+function nitoriSearch(q){
+  return "https://www.nitori-net.jp/ec/search/?q=" + encodeURIComponent(q);
+}
+function buyLinks(m, manualCode){
+  var out = [];
+  if (m.asin){
+    out.push('<a class="btn" href="' + dpUrl(m.asin) + '" target="_blank" rel="noopener sponsored"><span class="btn-tx">Amazonで見る</span></a>');
+  }
+  var code = (/^\d{7}$/.test(manualCode || "") ? manualCode : null) || m.code || null;
+  if (code){
+    out.push('<a class="btn" href="' + nitoriUrl(code) + '" target="_blank" rel="noopener"><span class="btn-tx">ニトリ公式で見る</span></a>');
+  } else if (!m.asin){
+    out.push('<a class="btn" href="' + nitoriSearch(m.name) + '" target="_blank" rel="noopener"><span class="btn-tx">ニトリ公式で探す</span></a>');
+  }
+  return out.length ? '<div class="buy-btns">' + out.join("") + '</div>' : "";
+}
+
+/* ニトリアイテム一覧: {code, slug, name, size, w, d, h, icon}
+   実寸はニトリネット公式の仕様・サイズで確認した値（cm）。codeは7桁の商品コード、未確認は null。 */
+var PRODUCTS = [
+  {"code":"5850439","slug":"mini-spray-30","name":"小型スプレーボトル 30ml（2個入）","size":"幅4×奥行4×高さ9.2cm（1本あたり）","w":4,"d":4,"h":9.2,"icon":"spray","short":"小型スプレー30ml"},
+  {"code":"8912348","slug":"seasoning-100","name":"調味料入れ 100ml","size":"幅4.7×奥行4.7×高さ9.9cm","w":4.7,"d":4.7,"h":9.9,"icon":"jar","short":"調味料入れ100ml"},
+  {"code":"8912441","asin":"B0FQJ3KKJ9","slug":"mag-spice","name":"マグネットスパイスボトル","size":"幅3.7×奥行3.8×高さ10.5cm","w":3.7,"d":3.8,"h":10.5,"icon":"bottle","short":"マグネットスパイスボトル"},
+  {"code":"8912445","asin":"B0FQJ8N5R2","slug":"mag-flour","name":"マグネット小麦粉スパイスボトル","size":"幅5.8×奥行6×高さ10.5cm","w":5.8,"d":6,"h":10.5,"icon":"jar","short":"小麦粉スパイスボトル"},
+  {"code":"8912443","asin":"B0D5YK5JN9","slug":"mag-stocker-n","name":"マグネット調味料ストッカー","size":"幅11×奥行9×高さ10.5cm","w":11,"d":9,"h":10.5,"icon":"pot","short":"調味料ストッカー"},
+  {"code":"8937398","slug":"spice-s","name":"スパイスボトル S・380ml","size":"幅8.5×奥行6.2×高さ12.2cm","w":8.5,"d":6.2,"h":12.2,"icon":"jar","short":"スパイスボトルS"},
+  {"code":null,"slug":"spice-m","name":"スパイスボトル M・880ml","size":"幅12.6×奥行8.5×高さ12.2cm","w":12.6,"d":8.5,"h":12.2,"icon":"jar","short":"スパイスボトルM"},
+  {"code":null,"slug":"clary-s","name":"スパイスボトル クラリー S・340ml","size":"幅9.2×奥行6.2×高さ11.5cm","w":9.2,"d":6.2,"h":11.5,"icon":"jar","short":"クラリーS"},
+  {"code":null,"slug":"clary-m","name":"スパイスボトル クラリー M・1000ml","size":"幅15.3×奥行9.2×高さ11.5cm","w":15.3,"d":9.2,"h":11.5,"icon":"jar","short":"クラリーM"},
+  {"code":null,"slug":"oil-spray-s","name":"オイルスプレー S","size":"直径5×高さ12.5cm","w":5,"d":5,"h":12.5,"icon":"spray","short":"オイルスプレーS"},
+  {"code":null,"slug":"oil-2way","name":"2WAYオイルスプレーボトル 300ml","size":"幅7.6×奥行11.2×高さ18.6cm","w":7.6,"d":11.2,"h":18.6,"icon":"spray","short":"2WAYオイルスプレー"},
+  {"code":null,"slug":"micro-spray","name":"マイクロンスプレー 250ml（デコホーム）","size":"幅8.5×奥行6×高さ20cm","w":8.5,"d":6,"h":20,"icon":"spray","short":"マイクロンスプレー"},
+  {"code":null,"slug":"soy-ecran","name":"醤油差し M（エクラン）","size":"幅6×奥行5.8×高さ11.7cm","w":6,"d":5.8,"h":11.7,"icon":"soy","short":"醤油差しM"},
+  {"code":null,"slug":"soy-push","name":"プッシュワン しょうゆ差し","size":"幅6.1×奥行6.1×高さ11.1cm","w":6.1,"d":6.1,"h":11.1,"icon":"soy","short":"プッシュワン"},
+  {"code":null,"slug":"soy-cap-s","name":"キャップ付しょうゆ差し 小","size":"幅5.3×奥行5.3×高さ11.1cm","w":5.3,"d":5.3,"h":11.1,"icon":"soy","short":"キャップ付しょうゆ差し小"},
+  {"code":null,"slug":"oil-vinegar-150","name":"オイル＆ビネガーボトル オーク 150ml","size":"幅4.8×奥行4.8×高さ20.5cm","w":4.8,"d":4.8,"h":20.5,"icon":"bottle","short":"オイル＆ビネガー150ml"},
+  {"code":null,"slug":"goma-mill","name":"ごますり器 セラミック刃 140ml","size":"幅6.2×奥行6.2×高さ13.5cm","w":6.2,"d":6.2,"h":13.5,"icon":"jar","short":"ごますり器"},
+  {"code":null,"slug":"seasoning-pot-k736","name":"湿気を防ぐ調味料ポット 370ml","size":"幅6.8×奥行15.5×高さ9.5cm","w":6.8,"d":15.5,"h":9.5,"icon":"pot","short":"調味料ポット370ml"},
+  {"code":"8912425","asin":"B0D5YFSPRJ","slug":"mag-oil-250","name":"マグネットオイルボトル 250ml","size":"幅5.5×奥行5.7×高さ17.2cm","w":5.5,"d":5.7,"h":17.2,"icon":"bottle","short":"マグネットオイルボトル"},
+  {"code":"5858285","slug":"disp-hf305","name":"ディスペンサー 350ml（HF305）","size":"幅7.2×奥行7.2×高さ18cm","w":7.2,"d":7.2,"h":18,"icon":"dispenser","short":"ディスペンサー350ml"},
+  {"code":"8511136","slug":"bath-400","name":"ディスペンサー バスボトル 400ml","size":"幅6.8×奥行6.8×高さ18cm","w":6.8,"d":6.8,"h":18,"icon":"dispenser","short":"バスボトル400ml"},
+  {"code":"8511137","slug":"bath-600","name":"ディスペンサー バスボトル 600ml","size":"幅6.8×奥行6.8×高さ22cm","w":6.8,"d":6.8,"h":22,"icon":"dispenser","short":"バスボトル600ml"},
+  {"code":"8511138","slug":"bath-800","name":"ディスペンサー バスボトル 800ml","size":"幅7.9×奥行7.9×高さ22cm","w":7.9,"d":7.9,"h":22,"icon":"dispenser","short":"バスボトル800ml"},
+  {"code":"8511491","slug":"urban-550","name":"詰め替えやすいディスペンサー Nアーバン 550ml","size":"幅7.3×奥行8.7×高さ22.5cm","w":7.3,"d":8.7,"h":22.5,"icon":"dispenser","short":"Nアーバン550ml"},
+  {"code":null,"slug":"urban-foam-300","name":"泡ディスペンサー Nアーバン 300ml","size":"幅7.2×奥行8.3×高さ16.5cm","w":7.2,"d":8.3,"h":16.5,"icon":"dispenser","short":"泡Nアーバン300ml"},
+  {"code":null,"slug":"clear-g-450","name":"ディスペンサー クリアG 450ml","size":"幅6.7×奥行6.7×高さ16.5cm","w":6.7,"d":6.7,"h":16.5,"icon":"dispenser","short":"クリアG450ml"},
+  {"code":"8511641","slug":"mag-disp-cl","name":"マグネットディスペンサー 500ml","size":"幅7×奥行9×高さ24cm","w":7,"d":9,"h":24,"icon":"dispenser","short":"マグネットディスペンサー"},
+  {"code":"8530766","slug":"laundry-mag-500","name":"マグネット詰め替え用ランドリーボトル 500ml","size":"幅7×奥行7.2×高さ22cm","w":7,"d":7.2,"h":22,"icon":"bottle","short":"ランドリーボトル500ml"},
+  {"code":"8501196","slug":"laundry-refill-500","name":"洗濯洗剤用 詰替えボトル 500ml","size":"幅7×奥行7×高さ23.5cm","w":7,"d":7,"h":23.5,"icon":"bottle","short":"洗剤詰替え500ml"},
+  {"code":"8500897","slug":"laundry-push-600","name":"押して計量詰め替え洗剤ボトル 600ml","size":"幅9×奥行6.5×高さ23cm","w":9,"d":6.5,"h":23,"icon":"bottle","short":"計量ボトル600ml"},
+  {"code":"8500898","slug":"laundry-push-1000","name":"押して計量詰め替え洗剤ボトル 1000ml","size":"幅13×奥行6.5×高さ23cm","w":13,"d":6.5,"h":23,"icon":"bottle","short":"計量ボトル1000ml"},
+  {"code":"8511485","slug":"tooth-sus","name":"歯ブラシスタンド SUS（シングル）","size":"幅6.2×奥行6.2×高さ10.5cm","w":6.2,"d":6.2,"h":10.5,"icon":"stand","short":"歯ブラシスタンドSUS"},
+  {"code":"8511374","slug":"tooth-cube","name":"歯ブラシスタンド キューブ","size":"幅7.2×奥行7.2×高さ9cm","w":7.2,"d":7.2,"h":9,"icon":"stand","short":"歯ブラシスタンドキューブ"},
+  {"code":null,"slug":"cup-marble","name":"ポリレジン コップ（マーブル GS01）","size":"幅7.1×奥行7.1×高さ11.1cm","w":7.1,"d":7.1,"h":11.1,"icon":"cup","short":"コップ マーブル"},
+  {"code":null,"slug":"soap-marble","name":"ポリレジン ソープディッシュ（マーブル GS01）","size":"幅13.2×奥行9.4×高さ2.3cm","w":13.2,"d":9.4,"h":2.3,"icon":"soap","short":"ソープディッシュ"},
+  {"code":null,"slug":"sponge-stick","name":"ペタッと貼り付く へたりにくいバススポンジ","size":"幅6.8×奥行13.9×高さ4cm","w":6.8,"d":13.9,"h":4,"icon":"sponge","short":"貼り付くバススポンジ"},
+  {"code":null,"slug":"sponge-yuaka","name":"水だけで湯垢・石けんカスすっきりバススポンジ","size":"幅8×奥行5×高さ16cm","w":8,"d":5,"h":16,"icon":"sponge","short":"湯垢バススポンジ"},
+  {"code":null,"slug":"travel-set","name":"トラベルボトル 3個入り（モカ）","size":"幅10×奥行4.7×高さ13.3cm（ケース込み）","w":10,"d":4.7,"h":13.3,"icon":"bottle","short":"トラベルボトル3個入"},
+  {"code":"5897311","slug":"spoon-deco","name":"シリコーン調理スプーン（デコホーム）","size":"長さ26.6cm","w":7.5,"d":3.3,"h":26.6,"icon":"spoon","short":"調理スプーン"},
+  {"code":"5897314","slug":"ladle-dh314","name":"シリコーンおたま（DH314）","size":"長さ29.5cm","w":9,"d":7,"h":29.5,"icon":"ladle","short":"シリコーンおたま"},
+  {"code":"5897315","slug":"turner-deco","name":"シリコーンターナー（デコホーム）","size":"長さ32.5cm","w":8.2,"d":5,"h":32.5,"icon":"turner","short":"シリコーンターナー"},
+  {"code":null,"slug":"turner-days","name":"オールナイロンターナー（Days）","size":"長さ31.6cm","w":8.3,"d":4.5,"h":31.6,"icon":"turner","short":"ナイロンターナー"}
+];
+var M = {};       /* slug -> {name, size, w, h, short, icon} */
+var D3 = {};      /* slug -> [幅, 奥行, 高さ] */
+var CODEMAP = {}; /* 商品コード(文字列) -> slug */
+var CATALOG_SLUGS = [];
+PRODUCTS.forEach(function(p){
+  M[p.slug] = {name:p.name, size:p.size, w:p.w, h:p.h, short:p.short || p.name, icon:p.icon, code:p.code || null, asin:p.asin || null};
+  D3[p.slug] = [p.w, p.d, p.h];
+  CATALOG_SLUGS.push(p.slug);
+  if (p.code) CODEMAP[String(p.code)] = p.slug;
+});
+
+
+/* フック用アイテム（slug: 長さcm）。fridgeではフック判定、それ以外は通常判定 */
+var HOOK = {"spoon-deco":26.6, "ladle-dh314":29.5, "turner-deco":32.5, "turner-days":31.6};
+/* tower製品の収納スペース目安（幅×奥行×高さ cm）。tray=trueは高さがフチを超えても立てて置ける */
+var SPACES = {
+  "spice":   {w:3.3, d:3.4, h:10.2},
+  "spiceL":  {w:4.4, d:4.6, h:9.7},
+  "stocker": {w:10.5, d:8.5, h:10},
+  "rack":    {w:18, d:11.5, h:8, tray:true},
+  "boxsq":   {w:6.6, d:6.8, h:10.2, label:"1区画"},
+  "boxwide": {w:7.8, d:6.8, h:10.2, label:"1区画"},
+  "fridge":  {w:24, d:6, h:20, label:"段", hook:35},
+  "bathrack":{w:17.5, d:8, h:8, tray:true},
+  "bath30":  {w:29, d:9.5, h:8.5, tray:true},
+  "bath60":  {w:59, d:9.5, h:8.5, tray:true},
+  "dust":    {w:15, d:7, h:17.5}
+};
+function fmt(n){ return String(Math.round(n * 100) / 100); }
+function r2(n){ return Math.round(n * 100) / 100; }
+/* 判定: ok=収まる / tight=際どい（実測推奨） / no=入らない / hook=フックに掛けられる */
+function judge(slug, pid){
+  var sp = SPACES[pid];
+  if (!sp) return "no";
+  if (HOOK[slug] && sp.hook){
+    return HOOK[slug] <= sp.hook ? "hook" : "no";
+  }
+  var d = D3[slug];
+  if (!d) return "no";
+  var best = null;
+  var perms = [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  perms.forEach(function(pm){
+    var ow = r2(Math.max(0, d[pm[0]] - sp.w));
+    var od = r2(Math.max(0, d[pm[1]] - sp.d));
+    var oh = sp.tray ? 0 : r2(Math.max(0, d[pm[2]] - sp.h));
+    var tot = ow + od + oh;
+    if (!best || tot < best.tot) best = {ow:ow, od:od, oh:oh, tot:tot};
+  });
+  if (best.tot <= 0) return "ok";
+  if (best.ow <= 0.3 && best.od <= 0.3 && best.oh <= 0.3) return "tight";
+  if (best.ow === 0 && best.od === 0 && best.oh <= 1.5) return "tight";
+  return "no";
+}
+var VERDICT = {
+  ok:   {cls:"ok",   text:"収まる"},
+  tight:{cls:"tight", text:"際どい（実測推奨）"},
+  no:   {cls:"no",   text:"入らない"},
+  hook: {cls:"hook", text:"フックに掛けられる"}
+};
+
+/* tower製品 */
+var T = [
+ {id:"spice", name:"マグネットスパイスボトルホルダー", size:"幅3.7×奥行3.8×高さ10.5cm",
+  emptyNote:"ニトリの全42点のうち、このホルダーの目安（径 約3.6cm・高さ10.5cm以下）に収まるボトルは<strong>ありませんでした</strong>。いちばん小さい小型スプレーボトルでも幅4cmで、目安を約0.4cm上回ります。代わりに、ニトリの「マグネットスパイスボトル」（幅3.7×奥行3.8×高さ10.5cm）はホルダーに入れるのではなく、単体で冷蔵庫に貼って使うタイプです。下の「自分で選んで追加」で全アイテムの判定を確認できます。",
+  fits:[]},
+ {id:"spiceL", name:"マグネットスパイスボトルホルダー L", size:"幅4.8×奥行5×高さ10cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["mini-spray-30","幅4cm・高さ9.2cmで、Lの内側にすっぽり立つ"],
+    ["seasoning-100","幅4.7cmが上限に近く際どい（目安）。実測推奨"],
+    ["mag-spice","高さ10.5cmが上限を上回り際どい（目安）。実測推奨"]
+  ]}]},
+ {id:"stocker", name:"マグネット調味料ストッカー", size:"幅11×奥行9×高さ10.5cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["seasoning-100","余裕をもって収まる。スパイスの小分けに"],
+    ["mag-flour","高さ10.5cmで立てると上限とほぼ同じ。寝かせれば余裕をもって収まる"],
+    ["mag-spice","ニトリのマグネットスパイスボトルが1本すっぽり入る"],
+    ["tooth-cube","洗面小物入れとして立てて収まる"],
+    ["tooth-sus","立てても寝かせても収まる大きさ"]
+  ]}]},
+ {id:"rack", name:"マグネットストッカーラック", size:"幅18.5×奥行12×高さ8.5cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["spice-s","底面に載る。2個並べられる"],
+    ["spice-m","幅12.6cmが底面に載る"],
+    ["clary-m","幅15.3cmが底面の幅に収まる"],
+    ["mag-stocker-n","ニトリの調味料ストッカー自体が台に載る大きさ"],
+    ["seasoning-pot-k736","取っ手込みの奥行15.5cmを幅方向に向けて載る"],
+    ["soap-marble","トレーとして台に載る"]
+  ]}]},
+ {id:"boxsq", name:"マグネットストレージボックス スクエア", size:"幅7×奥行7.2×高さ10.5cm",
+  fits:[{g:"収まるニトリアイテム（1区画あたり）", items:[
+    ["seasoning-100","1区画に立てて収まる"],
+    ["mini-spray-30","1区画に立つ。化粧水などの小分けに"],
+    ["mag-spice","高さが上限近くで際どい（目安）。実測推奨"],
+    ["mag-flour","高さが上限近くで際どい（目安）。実測推奨"],
+    ["tooth-sus","高さが上限近くで際どい（目安）。実測推奨"]
+  ]}]},
+ {id:"boxwide", name:"マグネットストレージボックス ワイド", size:"幅24.5×奥行7.2×高さ10.5cm",
+  fits:[{g:"収まるニトリアイテム（1区画あたり）", items:[
+    ["seasoning-100","1区画に立てて収まる"],
+    ["mini-spray-30","1区画に立つ"],
+    ["mag-flour","高さが上限近くで際どい（目安）。実測推奨"],
+    ["soy-cap-s","高さ11.1cmが上限近くで際どい（目安）。実測推奨"],
+    ["tooth-sus","高さが上限近くで際どい（目安）。実測推奨"]
+  ]}]},
+ {id:"fridge", name:"冷蔵庫サイドラック", size:"幅24.5×奥行6.5×高さ34cm",
+  fits:[
+   {g:"段に置く", items:[
+    ["mag-oil-250","奥行5.7cmで段に立つ。液体調味料用"],
+    ["oil-vinegar-150","細身で段に立つ。高さ20.5cmがあるので最上段向け"],
+    ["soy-ecran","奥行5.8cmで段に立つ"],
+    ["soy-push","径6.1cmが段の奥行目安に近く際どい（目安）。実測推奨"],
+    ["micro-spray","幅8.5×奥行6cm・高さ20cmで段の上限ぴったり（目安）。実測推奨"]
+   ]},
+   {g:"フックに掛ける", items:[
+    ["spoon-deco","柄先端の穴をフックに掛ける"],
+    ["ladle-dh314","柄先端の穴をフックに掛ける"],
+    ["turner-deco","柄先端の穴をフックに掛ける"],
+    ["turner-days","柄先端の穴をフックに掛ける"]
+   ]}
+  ]},
+ {id:"bathrack", name:"マグネットバスルームラック", size:"幅18×奥行8.5×高さ8cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["tooth-sus","トレイに載る"],
+    ["tooth-cube","トレイに載る"],
+    ["cup-marble","直径7.1cmがトレイの奥行に収まる"],
+    ["sponge-stick","長さ13.9cmを幅方向に向けてトレイに載る"],
+    ["sponge-yuaka","幅8×奥行5cmでトレイに載る"]
+  ]}]},
+ {id:"bath30", name:"マグネットバスルーム収納ラック W30", size:"幅30×奥行10×高さ9cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["bath-400","底面に余裕をもって立つ"],
+    ["clear-g-450","底面に立つ"],
+    ["urban-foam-300","奥行8.3cmがトレイに収まる"],
+    ["disp-hf305","底面に立つ"],
+    ["micro-spray","浴室掃除用として立てる"]
+  ]}]},
+ {id:"bath60", name:"マグネットバスルーム収納ラック W60", size:"幅60×奥行10×高さ9cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["bath-800","幅7.9cmで余裕をもって立つ。家族分を並べられる"],
+    ["bath-600","シャンプー・コンディショナー用に並べて置ける"],
+    ["urban-550","奥行8.7cmがトレイに収まる"],
+    ["laundry-push-600","幅9cmがトレイの幅に収まる"],
+    ["mag-disp-cl","奥行9cmでトレイに立つ"]
+  ]}]},
+ {id:"dust", name:"マグネットダストボックス＆収納ケース", size:"内寸 幅15×奥行7×高さ17.5cm",
+  fits:[{g:"収まるニトリアイテム", items:[
+    ["clary-s","幅9.2×奥行6.2cmで内寸に収まる"],
+    ["seasoning-100","立てて収納できる"],
+    ["oil-spray-s","直径5cmで立てて収まる"],
+    ["travel-set","ケースごと立てて収まる（幅10×奥行4.7cm）"],
+    ["mag-flour","立てて収まる"]
+  ]}]}
+];
+
+var grid = document.getElementById("prodGrid");
+T.forEach(function(p, i){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "prod-btn";
+  b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+  b.setAttribute("aria-label", p.name + "を選ぶ");
+  b.innerHTML = '<span class="thumb"><img src="assets/tower/' + p.id + '.webp" alt="" loading="lazy" /></span>' +
+    '<span class="pname">' + p.name.replace("マグネット","") + '</span>' +
+    '<span class="psize">' + p.size + '</span>';
+  b.addEventListener("click", function(){ select(p.id); });
+  b.dataset.pid = p.id;
+  grid.appendChild(b);
+});
+
+var currentPid = "spiceL";
+
+/* カルーセル: 横スクロールではなく、その場で1枚ずつ切り替える。
+   ページ内にビューポート幅を超える中身を作らないための方式。 */
+function attachSlider(gridEl, prevBtn, nextBtn, dotsEl){
+  var idx = 0;
+  function cards(){ return gridEl.querySelectorAll(".item-card"); }
+  function render(){
+    var cs = cards();
+    if (idx > cs.length - 1) idx = Math.max(0, cs.length - 1);
+    if (idx < 0) idx = 0;
+    cs.forEach(function(c, i){
+      var on = i === idx;
+      c.classList.toggle("is-active", on);
+      if (on) c.removeAttribute("aria-hidden");
+      else c.setAttribute("aria-hidden", "true");
+    });
+    if (prevBtn) prevBtn.disabled = idx <= 0;
+    if (nextBtn) nextBtn.disabled = idx >= cs.length - 1;
+    if (dotsEl){
+      var dbtns = dotsEl.querySelectorAll("button");
+      dbtns.forEach(function(b, bi){
+        if (bi === idx) b.setAttribute("aria-current", "true");
+        else b.removeAttribute("aria-current");
+      });
+    }
+  }
+  function goTo(i){ idx = i; render(); }
+  function step(dir){ goTo(idx + dir); }
+  if (prevBtn) prevBtn.addEventListener("click", function(){ step(-1); });
+  if (nextBtn) nextBtn.addEventListener("click", function(){ step(1); });
+  var startX = null, swiped = false;
+  gridEl.addEventListener("pointerdown", function(e){ startX = e.clientX; }, {passive:true});
+  gridEl.addEventListener("pointerup", function(e){
+    if (startX === null) return;
+    var dx = e.clientX - startX;
+    startX = null;
+    if (Math.abs(dx) >= 42){ swiped = true; step(dx < 0 ? 1 : -1); }
+  }, {passive:true});
+  gridEl.addEventListener("click", function(e){
+    if (swiped){ e.preventDefault(); e.stopPropagation(); swiped = false; }
+  }, true);
+  render();
+  return { goTo: goTo, step: step, render: render, index: function(){ return idx; } };
+}
+
+function makeCarousel(cards){
+  var carousel = document.createElement("div");
+  carousel.className = "carousel-wrap";
+  var prevBtn = document.createElement("button");
+  prevBtn.type = "button";
+  prevBtn.className = "slide-btn slide-prev";
+  prevBtn.setAttribute("aria-label", "前のアイテムへ");
+  prevBtn.innerHTML = '<span aria-hidden="true">‹</span>';
+  var nextBtn = document.createElement("button");
+  nextBtn.type = "button";
+  nextBtn.className = "slide-btn slide-next";
+  nextBtn.setAttribute("aria-label", "次のアイテムへ");
+  nextBtn.innerHTML = '<span aria-hidden="true">›</span>';
+  var gridEl = document.createElement("div");
+  gridEl.className = "item-grid";
+  cards.forEach(function(c){ gridEl.appendChild(c); });
+  carousel.appendChild(prevBtn);
+  carousel.appendChild(gridEl);
+  carousel.appendChild(nextBtn);
+  var dotsEl = null;
+  if (cards.length > 1){
+    dotsEl = document.createElement("div");
+    dotsEl.className = "slide-dots";
+    cards.forEach(function(_, di){
+      var db = document.createElement("button");
+      db.type = "button";
+      db.setAttribute("aria-label", (di + 1) + "番目のアイテムへ");
+      dotsEl.appendChild(db);
+    });
+    carousel.appendChild(dotsEl);
+  }
+  var slider = attachSlider(gridEl, prevBtn, nextBtn, dotsEl);
+  if (dotsEl){
+    dotsEl.querySelectorAll("button").forEach(function(db, di){
+      db.addEventListener("click", function(){ slider.goTo(di); });
+    });
+  }
+  return carousel;
+}
+
+function select(pid){
+  var p = null;
+  T.forEach(function(x){ if (x.id === pid) p = x; });
+  if (!p) return;
+  currentPid = pid;
+  var btns = grid.querySelectorAll(".prod-btn");
+  btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.pid === pid ? "true" : "false"); });
+
+  document.getElementById("fitSub").textContent = p.emptyNote
+    ? "「" + p.name + "」に収まるニトリアイテムを探しました。"
+    : "「" + p.name + "」に収まるニトリの定番アイテムです。";
+
+  var wrap = document.getElementById("fitGroups");
+  wrap.innerHTML = "";
+  if (p.emptyNote){
+    var note = document.createElement("div");
+    note.className = "empty-note";
+    note.innerHTML = p.emptyNote;
+    wrap.appendChild(note);
+  }
+  p.fits.forEach(function(g){
+    if (g.g.indexOf("収まるニトリアイテム") !== 0){
+      var head = document.createElement("p");
+      head.className = "group-head";
+      head.innerHTML = '<span class="dot"></span>' + g.g;
+      wrap.appendChild(head);
+    }
+    var cards = [];
+    g.items.forEach(function(it){
+      var m = M[it[0]];
+      if (!m) return;
+      var card = document.createElement("article");
+      card.className = "item-card";
+      card.innerHTML = '<div class="item-thumb"><img src="assets/nitori/' + it[0] + '.webp" alt="' + m.name + 'の線画イラスト" loading="lazy" /></div>' +
+        '<div class="item-body"><h3>' + m.name + '</h3>' +
+        '<p class="item-size">実寸 ' + m.size + '</p>' +
+        '<p class="item-fit">' + it[1] + '</p>' +
+        buyLinks(m, null) + '</div>';
+      cards.push(card);
+    });
+    if (cards.length) wrap.appendChild(makeCarousel(cards));
+  });
+
+  renderCustom();
+}
+
+/* ---- 自分で選んで追加 ---- */
+var customAdded = [];
+var customGrid = document.getElementById("customGrid");
+var customSelect = document.getElementById("customSelect");
+var customEmpty = document.getElementById("customEmpty");
+var customPrev = document.getElementById("customPrev");
+var customNext = document.getElementById("customNext");
+var MANUAL = {}; /* 実寸を手入力したアイテム: key -> {code} */
+var customSlider = attachSlider(customGrid, customPrev, customNext, document.getElementById("customDots"));
+
+function buildPicker(){
+  customSelect.innerHTML = "";
+  CATALOG_SLUGS.forEach(function(slug){
+    if (!M[slug]) return;
+    var opt = document.createElement("option");
+    opt.value = slug;
+    opt.textContent = M[slug].name;
+    customSelect.appendChild(opt);
+  });
+}
+
+function spaceText(pid){
+  var sp = SPACES[pid];
+  var s = fmt(sp.w) + "×" + fmt(sp.d) + "×" + fmt(sp.h) + "cm";
+  if (sp.label) s += "（" + sp.label + "）";
+  if (sp.hook) s += "／フックは長さ" + sp.hook + "cmまで";
+  return s;
+}
+
+function renderCustom(){
+  customGrid.innerHTML = "";
+  customEmpty.style.display = customAdded.length ? "none" : "";
+  document.getElementById("customCarousel").hidden = !customAdded.length;
+  var opts = customSelect.querySelectorAll("option");
+  opts.forEach(function(o){ o.disabled = customAdded.indexOf(o.value) !== -1; });
+  customAdded.forEach(function(slug){
+    var m = M[slug];
+    if (!m) return;
+    var v = VERDICT[judge(slug, currentPid)];
+    var isManual = !!MANUAL[slug];
+    var thumb = isManual
+      ? '<div class="item-thumb"><span style="font-size:.82rem;font-weight:700;letter-spacing:.18em;border:1.5px dashed var(--ink3);border-radius:10px;padding:10px 18px;">実寸入力</span></div>'
+      : '<div class="item-thumb"><img src="assets/nitori/' + slug + '.webp" alt="' + m.name + 'の線画イラスト" loading="lazy" /></div>';
+    var itemDims = HOOK[slug]
+      ? "長さ " + fmt(HOOK[slug]) + "cm"
+      : fmt(D3[slug][0]) + "×" + fmt(D3[slug][1]) + "×" + fmt(D3[slug][2]) + "cm（幅×奥行×高さ）";
+    var fitNote = "";
+    var sp = SPACES[currentPid];
+    if (sp.tray && v.cls === "ok" && D3[slug][2] > sp.h && !HOOK[slug]){
+      fitNote = "高さはフチを超えますが、立てて置けます。";
+    }
+    if (v.cls === "hook"){
+      fitNote = "柄先端の穴を下部フックに掛けます。";
+    }
+    var card = document.createElement("article");
+    card.className = "item-card custom";
+    card.innerHTML = thumb +
+      '<button type="button" class="remove-btn" aria-label="' + m.name + 'を削除">×</button>' +
+      '<div class="item-body"><h3>' + m.name + '</h3>' +
+      '<p class="item-size">実寸 ' + m.size + '</p>' +
+      '<p style="margin:0"><span class="verdict ' + v.cls + '">' + v.text + '</span></p>' +
+      '<p class="vs">アイテム ' + itemDims + '<br />スペース目安 ' + spaceText(currentPid) + '</p>' +
+      '<p class="item-fit">' + fitNote + '</p>' +
+      buyLinks(m, isManual ? MANUAL[slug].code : null) + '</div>';
+    card.querySelector(".remove-btn").addEventListener("click", function(){
+      customAdded = customAdded.filter(function(s){ return s !== slug; });
+      if (MANUAL[slug]){ delete MANUAL[slug]; delete M[slug]; delete D3[slug]; }
+      renderCustom();
+    });
+    customGrid.appendChild(card);
+  });
+  var cDots = document.getElementById("customDots");
+  cDots.innerHTML = "";
+  cDots.style.display = customAdded.length > 1 ? "" : "none";
+  customAdded.forEach(function(_, idx){
+    var db = document.createElement("button");
+    db.type = "button";
+    db.setAttribute("aria-label", (idx + 1) + "番目のアイテムへ");
+    db.addEventListener("click", function(){ customSlider.goTo(idx); });
+    cDots.appendChild(db);
+  });
+  customSlider.render();
+}
+document.getElementById("customAdd").addEventListener("click", function(){
+  var slug = customSelect.value;
+  if (!slug || customAdded.indexOf(slug) !== -1) return;
+  customAdded.push(slug);
+  renderCustom();
+  customSlider.goTo(customAdded.length - 1);
+});
+
+/* ---- 商品コードで探す ---- */
+var lastCode = "";
+var codeInput = document.getElementById("codeInput");
+var codeResult = document.getElementById("codeResult");
+var codeMsg = document.getElementById("codeMsg");
+var codeMissing = document.getElementById("codeMissing");
+
+function scrollCustomToEnd(){
+  customSlider.goTo(customAdded.length - 1);
+}
+function searchByCode(){
+  var code = codeInput.value.replace(/[^0-9]/g, "");
+  codeResult.hidden = false;
+  if (!/^\d{7}$/.test(code)){
+    codeMsg.textContent = "7桁の数字で入力してください（例：8912348）。";
+    codeMissing.hidden = true;
+    return;
+  }
+  lastCode = code;
+  var slug = CODEMAP[code];
+  if (slug && M[slug]){
+    codeMissing.hidden = true;
+    if (customAdded.indexOf(slug) === -1){
+      customAdded.push(slug);
+      renderCustom();
+      scrollCustomToEnd();
+      codeMsg.textContent = "コード " + code + " は「" + M[slug].name + "」でした。「自分で選んで追加」の一覧に、判定つきで追加しました。";
+    } else {
+      codeMsg.textContent = "コード " + code + " は「" + M[slug].name + "」です。すでに一覧に追加されています。";
+    }
+    return;
+  }
+  codeMsg.textContent = "このコード（" + code + "）は未登録でした。外部で検索するか、実寸を入力するとその場で判定が出ます。";
+  document.getElementById("rakutenBtn").href = "https://search.rakuten.co.jp/search/mall/" + encodeURIComponent(code) + "/";
+  document.getElementById("nitoriCodeBtn").href = nitoriSearch(code);
+  codeMissing.hidden = false;
+}
+document.getElementById("codeBtn").addEventListener("click", searchByCode);
+codeInput.addEventListener("keydown", function(e){
+  if (e.key === "Enter"){ e.preventDefault(); searchByCode(); }
+});
+
+var manShape = document.getElementById("manShape");
+manShape.addEventListener("change", function(){
+  var cyl = manShape.value === "cyl";
+  document.getElementById("manBoxRow").hidden = cyl;
+  document.getElementById("manCylRow").hidden = !cyl;
+});
+document.getElementById("manualForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var err = document.getElementById("manErr");
+  var w, d, h, sizeText;
+  if (manShape.value === "cyl"){
+    var dia = parseFloat(document.getElementById("manDia").value);
+    var hc = parseFloat(document.getElementById("manHC").value);
+    if (!(dia > 0) || !(hc > 0)){ err.textContent = "直径と高さを入力してください。"; return; }
+    w = dia; d = dia; h = hc;
+    sizeText = "直径" + fmt(dia) + "×高さ" + fmt(hc) + "cm（手入力）";
+  } else {
+    var bw = parseFloat(document.getElementById("manW").value);
+    var bd = parseFloat(document.getElementById("manD").value);
+    var bh = parseFloat(document.getElementById("manH").value);
+    if (!(bw > 0) || !(bd > 0) || !(bh > 0)){ err.textContent = "幅・奥行・高さを入力してください。"; return; }
+    w = bw; d = bd; h = bh;
+    sizeText = "幅" + fmt(bw) + "×奥行" + fmt(bd) + "×高さ" + fmt(bh) + "cm（手入力）";
+  }
+  err.textContent = "";
+  var code = lastCode || "手入力";
+  var key = "manual-" + code;
+  MANUAL[key] = {code: code};
+  M[key] = {name: "商品コード " + code, size: sizeText, w: w, h: h, short: code, icon: "bottle"};
+  D3[key] = [w, d, h];
+  if (customAdded.indexOf(key) === -1) customAdded.push(key);
+  renderCustom();
+  scrollCustomToEnd();
+  codeMsg.textContent = "実寸を入力したアイテム（商品コード " + code + "）を「自分で選んで追加」の一覧に追加しました。";
+});
+
+/* ---- 初期化 ---- */
+buildPicker();
+/* 初期選択は「ホルダー L」（収まるアイテムが並ぶ製品） */
+T.forEach(function(x){ if (x.id === currentPid){ /* noop */ } });
+grid.querySelectorAll(".prod-btn").forEach(function(b){
+  b.setAttribute("aria-pressed", b.dataset.pid === currentPid ? "true" : "false");
+});
+select(currentPid);
+</script>
+<p class="tsukuriba-disclaimer" style="font-size:10px;text-align:center;padding:8px 16px 0">このツールは、個人で楽しむためのものです。掲載している情報は公式サイトなどをもとに作成していますが、正確性や最新性を保証するものではありません。価格や仕様は、必ず公式サイトでご確認ください。ご利用によって生じたいかなるトラブル・損害についても、当方は一切の責任を負いません。</p><p class="tsukuriba-copyright" style="font-size:10px;text-align:center;padding:0 16px 16px">© 2026 つくりば</p></body>
+</html>
