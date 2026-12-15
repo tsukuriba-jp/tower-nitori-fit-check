@@ -223,6 +223,8 @@ border:1.5px solid var(--ink); z-index:2; pointer-events:none;
 .btn:focus-visible{ outline:3px solid var(--ink3); outline-offset:2px; }
 .item-body .btn{ align-self:flex-start; }
 .buy-btns{ display:flex; flex-direction:column; gap:10px; align-items:flex-start; }
+.tower-buy{ display:flex; justify-content:center; margin-top:22px; }
+.tower-buy .btn{ width:50%; min-width:220px; max-width:440px; }
 
 /* ---- footer notes ---- */
 footer .notes{ font-size:.84rem; color:var(--ink2); }
@@ -279,6 +281,7 @@ section, .hero, footer{ padding:44px 20px; }
       <p class="point-no">POINT 02</p>
       <h2 id="fitTitle">収まるニトリアイテム</h2>
       <p class="sec-sub" id="fitSub"></p>
+      <div class="tower-buy"><a class="btn" id="towerAmazon" href="https://www.amazon.co.jp/s?k=%E5%B1%B1%E5%B4%8E%E5%AE%9F%E6%A5%AD%20tower%20%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%83%E3%83%88%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%83%9C%E3%83%88%E3%83%AB%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%20L&tag=tarozirobr-22" target="_blank" rel="noopener sponsored"><span class="btn-tx">Amazonで探す</span></a></div>
     </div>
 
     <div id="fitGroups"></div>
@@ -694,6 +697,8 @@ function select(pid){
   currentPid = pid;
   var btns = grid.querySelectorAll(".prod-btn");
   btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.pid === pid ? "true" : "false"); });
+
+  document.getElementById("towerAmazon").href = "https://www.amazon.co.jp/s?k=" + encodeURIComponent("山崎実業 tower " + p.name) + "&tag=" + TAG;
 
   document.getElementById("fitSub").textContent = p.emptyNote
     ? "「" + p.name + "」に収まるニトリアイテムを探しました。"
